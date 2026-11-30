@@ -1,9 +1,37 @@
 body{
     background-color:lavender;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #333;
 }
-header{
+.navbar{
+    background-color: #343044 !important;
+    padding: 15px;
+}
+.navbar .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.navbar a{
+    text-decoration: none;
+}
+.navbar .nav-link:hover, .navbar .navbar-brand:hover{
+    color: #d8c5ff !important;
+}
+h1{
     text-align: center;
-    padding-top: 50px;
+    margin: 30px 0;
+    color: #493c67;
+}
+h2{
+    color: #594777;
+    margin-bottom: 20px;
+}
+h3{
+    color: #594777;
 }
 #navlist li {
     text-align:center;
@@ -32,17 +60,106 @@ header{
     width: 100%;
     list-style-type: none;
 }
-h1{
-    text-align: center;
-}
-header {
-    margin-top: 0;
-    padding-top: 0;
-}
 main {
-    padding-left: 30px;
-    padding-right: 30px;
+    max-width: 1100px; 
+    margin: 25px auto;
+    padding:25px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+#cat{
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 12px;
 }
 #homeMain{
-    justify-content:center;
+    text-align:center;
+}
+main .row{
+    row-gap: 25px;
+}
+main .col-md-3{
+    padding: 15px;
+}
+input, textarea{
+    max-width: 100%;
+    padding: 10px;
+    border: 1px solid #b9a9d3;
+    border-radius: 6px;
+}
+button, input[type="submit"]{
+    background-color: #594777;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+button:hover, input[type="submit"]:hover{
+    background-color: #78639c;
+}
+#output{
+    margin-top: 20px;
+}
+#output p{
+    background-color: #f1ebfa;
+    padding: 15px;
+    border-radius: 8px; 
+    margin-bottom: 12px;
+}
+.accordion{
+    margin.top:25px;
+}
+.accordion-button:not(.collapsed){
+    background-color: #e5d9f5;
+    color: #493c67;
+}
+.accordion-button:focus{
+    box-shadow: none;
+}
+form{
+    max-width: 600px;
+}
+form input, form textarea{
+    width: 100%;
+}
+form textarea{
+    min-height: 120px;
+}
+@media (max-width: 768px){
+    .navbar .container{
+        gap:10px;
+    }
+    main{
+        margin:15px;
+        padding: 18px;
+    }
+    h1{
+        font-size: 28px;
+    }
+    h2{
+        font-size: 23px;
+    }
+    #cat{
+        width: 100%;
+    }
+}
+@media (max-width: 480px){
+    .navbar .container{
+        flex-direction: column;
+        gap: 5px;
+    }
+    main{
+        margin: 10px;
+        padding: 15px;
+    }
+    h1{
+        font-size: 25px;
+    }
+    button{
+        margin-top: 8px;
+    }
 }
