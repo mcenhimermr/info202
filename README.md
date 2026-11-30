@@ -19,7 +19,7 @@
     3. Open index.html in a web browser
     4. The website should run as long as you have access to internet
 
-# Group Members and Roles
+## Group Members and Roles
 - Monique McEnhimer: Presenter/Developer
 - Mei Diaz: Designer
 - Latife Kerimi: Tester
