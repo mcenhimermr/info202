@@ -2,17 +2,22 @@
 # Access the site at: https://mcenhimermr.github.io/info202/
 
 # API Name and Documentation Link
-- Cat Facts API
+- API: Cat Facts API
 - Documentation: https://catfact.ninja/
 
 # Website Features
-- Home: 
-- Search:
-- About Us:
-- Contact:
+- Home: Includes a brief introduction to the website along with navigation instructions.
+- Search: Generates cat facts when the user clicks the "Get Cat Fact" button. Additionally includes "Did You Know?" dropdowns providing additional fun facts upon being clicked. 
+- About Us: Provides a brief bio for all team members including their name, role, and bio.
+- Contact: A form to contact the team. Asks for contact information including name, email, and a brief message. The form gets sent to the team upon pressing the submit button. 
 
 # Setup Instructions
-
+- To run the file in github, you can simply click the github link above.
+- To run the file locally:
+    1. Download all files including the folders into a single folder on your computer.
+    2. Open the folder in a coding application.
+    3. Open index.html in a web browser
+    4. The website should run as long as you have access to internet
 
 # Group Members and Roles
 - Monique McEnhimer: Presenter/Developer
