@@ -1,6 +1,7 @@
 document.getElementById("btnSearch").addEventListener("click", function(){
   const keyword = document.getElementById("searchInput").value.toLowerCase();
   const output = document.getElementById("output");
+  output.innerHTML = "";
 
   if(keyword === ""){
     output.textContent = "Please enter a keyword";
