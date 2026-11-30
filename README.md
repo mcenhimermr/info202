@@ -7,7 +7,7 @@
 
 ## Website Features
 - Home: Includes a brief introduction to the website along with navigation instructions.
-- Search: Generates cat facts when the user clicks the "Get Cat Fact" button. Additionally includes "Did You Know?" dropdowns providing additional fun facts upon being clicked. 
+- Search: Generates cat facts when the user inputs a keyword and clicks the search button. This retrieves up to 3 cat facts at a time that include the keyword. Additionally includes "Did You Know?" dropdowns providing additional fun facts upon being clicked. 
 - About Us: Provides a brief bio for all team members including their name, role, and bio.
 - Contact: A form to contact the team. Asks for contact information including name, email, and a brief message. The form gets sent to the team upon pressing the submit button. 
 
