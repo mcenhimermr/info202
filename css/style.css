@@ -43,3 +43,6 @@ main {
     padding-left: 30px;
     padding-right: 30px;
 }
+#homeMain{
+    justify-content:center;
+}
