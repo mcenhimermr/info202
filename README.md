@@ -1,5 +1,5 @@
-# info202
-# Access the site at: https://mcenhimermr.github.io/info202/
+## info202
+## Access the site at: https://mcenhimermr.github.io/info202/
 
 ## API Name and Documentation Link
 - API: Cat Facts API
