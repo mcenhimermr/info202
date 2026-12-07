@@ -23,5 +23,5 @@
 ## Group Members and Roles
 - Monique McEnhimer: Presenter/Developer/Tester/Designer
 - Mei Diaz: Designer
-- Latife Kerimi: Tester
-- Ivana Allotey: Researcher
+- Latife Kerimi: Researcher
+- Ivana Allotey: Tester
