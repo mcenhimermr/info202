@@ -20,7 +20,7 @@
     4. The website should run as long as you have access to internet
 
 ## Group Members and Roles
-- Monique McEnhimer: Presenter/Developer
+- Monique McEnhimer: Presenter/Developer/Tester
 - Mei Diaz: Designer
 - Latife Kerimi: Tester
 - Ivana Allotey: Researcher
