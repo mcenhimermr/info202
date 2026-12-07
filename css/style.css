@@ -148,10 +148,6 @@ form textarea{
     }
 }
 @media (max-width: 480px){
-    .navbar .container{
-        flex-direction: column;
-        gap: 5px;
-    }
     main{
         margin: 10px;
         padding: 15px;
