@@ -3,7 +3,8 @@
 
 ## API Name and Documentation Link
 - API: Cat Facts API
-- Documentation: https://catfact.ninja/
+- Documentation: https://catfact.ninja/docs
+- API Homepage: https://catfact.ninja/
 
 ## Website Features
 - Home: Includes a brief introduction to the website along with navigation instructions.
