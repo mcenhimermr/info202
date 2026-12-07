@@ -163,3 +163,8 @@ form textarea{
         margin-top: 8px;
     }
 }
+#logo{
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
